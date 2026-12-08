@@ -1,0 +1,7 @@
+hl.on("hyprland.start", function()
+	hl.exec_cmd(background_jpg .. " & waybar")
+end)
+hl.env("XCURSOR_THEME", "Adwaita")
+hl.env("XCURSOR_SIZE", "20")
+hl.env("HYPRCURSOR_THEME", "Adwaita")
+hl.env("HYPRCURSOR_SIZE", "20")

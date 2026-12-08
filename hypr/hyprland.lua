@@ -1,0 +1,6 @@
+require("lua/promaxima/animations")
+require("lua/promaxima/config")
+require("lua/promaxima/startup")
+require("lua/promaxima/keybinds")
+require("lua/promaxima/monitor")
+require("lua/promaxima/window")
